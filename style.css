@@ -1,17 +1,17 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  overflow: hidden;
-  background-color: #1a1a1a;
-  font-family: 'Inter', sans-serif;
+    overflow: hidden;
+    background-color: #1a1a1a;
+    font-family: 'Inter', sans-serif;
 }
 
 canvas {
-  display: block;
-  width: 100vw;
-  height: 100vh;
+    display: block;
+    width: 100vw;
+    height: 100vh;
 }
